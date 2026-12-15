@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRemote Update Portal — Kho Phiên Bản Chính Thức</title>
+  <meta name="description" content="Trang cập nhật chính thức của GRemote cho Android và Windows. Tải nhanh APK ARM64, bản Windows Host x64 và kiểm tra lịch sử thay đổi.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="logo.png" alt="GRemote Logo" class="brand-logo">
+        <div>
+          <div class="brand-name">GRemote</div>
+          <div class="brand-sub">Update Portal &amp; Release Archive</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <input id="search-input" class="search-input" type="search" placeholder="Tìm phiên bản / thay đổi...">
+        <a href="#install-guide" class="btn btn-ghost">Hướng dẫn</a>
+        <a href="https://github.com/Hoangbui000/gremote-updates/releases" target="_blank" rel="noopener" class="btn btn-ghost">GitHub Releases</a>
+      </div>
+    </header>
+
+    <section class="hero-card" id="latest-card">
+      <div class="hero-badges">
+        <span class="pill pill-accent">PHIÊN BẢN MỚI NHẤT</span>
+        <span class="pill" id="latest-type">Release</span>
+        <span class="pill" id="latest-date">-</span>
+        <span class="pill" id="latest-apk-size">APK</span>
+        <span class="pill" id="latest-win-size">Windows</span>
+      </div>
+      <h1 id="latest-title">GRemote v1.0.12</h1>
+      <p id="latest-desc" class="muted">Đang tải thông tin phiên bản mới nhất...</p>
+      <ul id="latest-notes" class="notes-list"></ul>
+
+      <div class="cta-row">
+        <a id="download-apk-btn" href="downloads/GRemote-Android-arm64.apk" download="GRemote-Android-arm64.apk" class="btn btn-primary">
+          Tải cho Android (APK ARM64)
+        </a>
+        <a id="download-win-btn" href="downloads/GRemote-Windows-x64.zip" download="GRemote-Windows-x64.zip" class="btn btn-secondary">
+          Tải cho Windows (ZIP x64)
+        </a>
+        <button id="copy-portal-btn" class="btn btn-ghost" type="button">
+          Sao chép link trang
+        </button>
+      </div>
+      <div id="latest-hashes" class="hint-bar hidden"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <h2>Lịch sử phát hành</h2>
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all" type="button">Tất cả</button>
+          <button class="filter-btn" data-filter="major" type="button">Major</button>
+          <button class="filter-btn" data-filter="minor" type="button">Minor</button>
+          <button class="filter-btn" data-filter="patch" type="button">Patch</button>
+        </div>
+      </div>
+      <div id="versions-grid" class="versions-grid"></div>
+    </section>
+
+    <section class="guide-section" id="install-guide">
+      <h2>Hướng dẫn kiểm tra &amp; cập nhật thủ công</h2>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <div class="step">1</div>
+          <div>
+            <h3>Kiểm tra trong ứng dụng</h3>
+            <p>Mở <strong>GRemote Host</strong> trên Windows hoặc <strong>GRemote</strong> trên Android, bấm nút <strong>Kiểm tra cập nhật</strong> để so sánh phiên bản hiện tại với bản mới nhất tại trang này.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">2</div>
+          <div>
+            <h3>Cập nhật trên Android (ARM64)</h3>
+            <p>Bấm <strong>Tải cho Android (APK ARM64)</strong>, mở file <code>GRemote-Android-arm64.apk</code> vừa tải và chọn <strong>Cập nhật</strong>. Danh sách máy tính đã ghép nối sẽ được giữ nguyên khi cài đè cùng chữ ký.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">3</div>
+          <div>
+            <h3>Cập nhật trên Windows (x64)</h3>
+            <p>Bấm chuột phải vào biểu tượng GRemote ở khay hệ thống &rarr; chọn <strong>Thoát hoàn toàn</strong>, tải <code>GRemote-Windows-x64.zip</code>, giải nén ghi đè <code>gremote-host.exe</code> &amp; <code>gremote_ffi.dll</code> rồi mở lại.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

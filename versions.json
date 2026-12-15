@@ -1,0 +1,30 @@
+[
+  {
+    "version": "1.0.12",
+    "buildNumber": 17,
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GRemote 1.0.12 — Điều khiển mặc định, tự kết nối, khay hệ thống, đồng bộ chuột ngược & kiểm tra cập nhật",
+    "releaseDate": "2026-12-15",
+    "releaseNotes": [
+      "Cho phép gõ phím trực tiếp vào ô đang chọn trên Windows mà không cần chạm lại từ điện thoại trước",
+      "Mặc định xin quyền xem và điều khiển chuột/bàn phím ngay khi kết nối",
+      "Tự động kết nối khi khởi động đối với thiết bị đã được tin cậy",
+      "Thu nhỏ GRemote Host vào khay hệ thống Windows khi bấm nút đóng",
+      "Đồng bộ ngược con trỏ chuột từ Windows về màn hình điện thoại (~30 Hz)",
+      "Hỗ trợ chọn tốc độ khung hình Tự động / 60 / 90 / 120 FPS và nút Kiểm tra cập nhật"
+    ],
+    "apkFileName": "GRemote-Android-arm64.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.12-b17/GRemote-Android-arm64.apk",
+    "portalUrl": "https://hoangbui000.github.io/gremote-updates/",
+    "fileSize": "31.6 MB",
+    "sha256": "154efea6b42be5f238a8c088d8269f466725067be18f2322cd6522c603bdbab3",
+    "desktop": {
+      "fileName": "GRemote-Windows-x64.zip",
+      "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.12-b17/GRemote-Windows-x64.zip",
+      "fileSize": "21.9 MB",
+      "sha256": "1355b4073a192bc639d0a2695d5a1d254c8ea63424b646771df6c47fa4d2f631"
+    },
+    "isLatest": true
+  }
+]

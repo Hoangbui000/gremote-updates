@@ -1,5 +1,30 @@
 [
   {
+    "version": "1.0.13",
+    "buildNumber": 18,
+    "type": "minor",
+    "typeName": "Minor Update",
+    "title": "GRemote 1.0.13 — Giao diện mới cho Windows & Android",
+    "releaseDate": "2026-12-15",
+    "releaseNotes": [
+      "Giao diện Dark Dashboard dạng thẻ bo góc với thanh trạng thái trực quan trên Windows Host",
+      "Giao diện Material 3 hỗ trợ Sáng/Tối tự động theo hệ thống trên Android",
+      "Làm mới màn hình ghép nối, thanh công cụ điều khiển và ô gõ phím trực tiếp"
+    ],
+    "apkFileName": "GRemote-Android-arm64.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.13-b18/GRemote-Android-arm64.apk",
+    "portalUrl": "https://hoangbui000.github.io/gremote-updates/",
+    "fileSize": "31.6 MB",
+    "sha256": "c736d6276dd1a95893f204e68c6c45557eb76eb179fe7d88c3fcfcf37a85f522",
+    "desktop": {
+      "fileName": "GRemote-Windows-x64.zip",
+      "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.13-b18/GRemote-Windows-x64.zip",
+      "fileSize": "21.9 MB",
+      "sha256": "93e5e8988d58164fa3d3413ade710962e5c01cf306544bdc4c49f00107052034"
+    },
+    "isLatest": true
+  },
+  {
     "version": "1.0.12",
     "buildNumber": 17,
     "type": "patch",
@@ -25,6 +50,6 @@
       "fileSize": "21.9 MB",
       "sha256": "1355b4073a192bc639d0a2695d5a1d254c8ea63424b646771df6c47fa4d2f631"
     },
-    "isLatest": true
+    "isLatest": false
   }
 ]

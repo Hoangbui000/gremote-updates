@@ -1,5 +1,31 @@
 [
   {
+    "version": "1.0.14",
+    "buildNumber": 69,
+    "type": "minor",
+    "typeName": "Minor Update",
+    "title": "GRemote 1.0.14 (Build 69) — Kết nối Internet, điều khiển hai chiều & cập nhật nền",
+    "releaseDate": "2026-12-27",
+    "releaseNotes": [
+      "Kết nối qua LAN, Internet không cần VPN và VPN dự phòng",
+      "Hai vai trò Điều khiển và Bị điều khiển trên Windows và Android",
+      "Âm thanh PC, clipboard hai chiều, chỉnh âm lượng và đánh thức từ xa",
+      "Tự kiểm tra, tải nền, xác minh SHA-256 và dọn bộ cài cũ"
+    ],
+    "apkFileName": "GRemote-Android-arm64.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.14-b69/GRemote-Android-arm64.apk",
+    "portalUrl": "https://hoangbui000.github.io/gremote-updates/",
+    "fileSize": "33.1 MB",
+    "sha256": "fc5b1f0974b482a50787194b6fb49f2a750721fbcab14154e3c778362ebcb5f1",
+    "desktop": {
+      "fileName": "GRemote-Windows-x64.zip",
+      "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.14-b69/GRemote-Windows-x64.zip",
+      "fileSize": "22.8 MB",
+      "sha256": "c396952d1f17665ae87c230f4d0012c61a5d965acebb5e458765cbae81e6f122"
+    },
+    "isLatest": true
+  },
+  {
     "version": "1.0.13",
     "buildNumber": 18,
     "type": "minor",
@@ -22,6 +48,6 @@
       "fileSize": "21.9 MB",
       "sha256": "93e5e8988d58164fa3d3413ade710962e5c01cf306544bdc4c49f00107052034"
     },
-    "isLatest": true
+    "isLatest": false
   }
 ]

@@ -1,6 +1,31 @@
 [
   {
     "version": "1.0.14",
+    "buildNumber": 70,
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GRemote 1.0.14 (Build 70) — Logo mới cho Windows và Android",
+    "releaseDate": "2026-12-31",
+    "releaseNotes": [
+      "Đồng bộ biểu tượng GRemote trên Windows, Android và trang cập nhật.",
+      "Bỏ dòng chữ trong biểu tượng để tên GRemote chỉ xuất hiện một lần bên cạnh logo.",
+      "Phóng lớn và căn giữa biểu tượng để dễ nhận ra ở kích thước nhỏ."
+    ],
+    "apkFileName": "GRemote-Android-arm64.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.14-b70/GRemote-Android-arm64.apk",
+    "portalUrl": "https://hoangbui000.github.io/gremote-updates/",
+    "fileSize": "33.1 MB",
+    "sha256": "085cb641f81b230b4250c8b5b1ca1cf50a27ab6f9120bbb7feef36b1f2bb0bfc",
+    "desktop": {
+      "fileName": "GRemote-Windows-x64.zip",
+      "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.14-b70/GRemote-Windows-x64.zip",
+      "fileSize": "23.5 MB",
+      "sha256": "27b171f24db68e29d33fc416ba64f43780fb3e0cbaea8f39a8ee783efcf270cd"
+    },
+    "isLatest": true
+  },
+  {
+    "version": "1.0.14",
     "buildNumber": 69,
     "type": "minor",
     "typeName": "Minor Update",
@@ -23,7 +48,7 @@
       "fileSize": "22.8 MB",
       "sha256": "c396952d1f17665ae87c230f4d0012c61a5d965acebb5e458765cbae81e6f122"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "1.0.13",

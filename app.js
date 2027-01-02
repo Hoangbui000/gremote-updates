@@ -40,8 +40,8 @@ async function loadPortal() {
   renderCatalog();
 }
 
-function resolveDownloadUrl(remoteUrl, localFileName, fallbackPath) {
-  if (portalInfo && localFileName) {
+function resolveDownloadUrl(remoteUrl, localFileName, fallbackPath, latest = true) {
+  if (portalInfo && latest && localFileName) {
     return `downloads/${encodeURIComponent(localFileName)}`;
   }
   if (remoteUrl && /^https:\/\//i.test(String(remoteUrl))) {
@@ -76,8 +76,9 @@ function renderHero() {
   if (dateEl) dateEl.textContent = latest.releaseDate || '-';
   if (apkSizeEl) apkSizeEl.textContent = `Android · ${latest.fileSize || 'APK'}`;
 
-  const desktop = latest.desktop || {};
-  if (winSizeEl) winSizeEl.textContent = `Windows · ${desktop.fileSize || 'ZIP'}`;
+  const installer = latest.desktop?.installer;
+  const desktop = installer || latest.desktop || {};
+  if (winSizeEl) winSizeEl.textContent = `Windows · ${desktop.fileSize || (installer ? 'EXE' : 'ZIP')}`;
 
   if (notesEl) {
     const notes = Array.isArray(latest.releaseNotes) ? latest.releaseNotes : [latest.releaseNotes].filter(Boolean);
@@ -93,6 +94,7 @@ function renderHero() {
   if (winBtn) {
     const winFile = desktop.fileName || 'GRemote-Windows-x64.zip';
     const winUrl = resolveDownloadUrl(desktop.downloadUrl, winFile, 'download-latest-win');
+    winBtn.textContent = installer ? 'Tải bộ cài Windows (EXE x64)' : 'Tải cho Windows (ZIP x64)';
     winBtn.href = winUrl;
     winBtn.setAttribute('download', winFile);
     winBtn.classList.toggle('hidden', !desktop.downloadUrl && !desktop.fileName);
@@ -132,10 +134,10 @@ function renderCatalog() {
   grid.innerHTML = filtered.map(v => {
     const notes = Array.isArray(v.releaseNotes) ? v.releaseNotes : [v.releaseNotes].filter(Boolean);
     const apkFile = v.apkFileName || `GRemote-Android-arm64.apk`;
-    const apkHref = resolveDownloadUrl(v.downloadUrl, apkFile, 'download-latest-apk');
-    const d = v.desktop || {};
+    const apkHref = resolveDownloadUrl(v.downloadUrl, apkFile, 'download-latest-apk', v.isLatest);
+    const d = v.desktop?.installer || v.desktop || {};
     const winFile = d.fileName || `GRemote-Windows-x64.zip`;
-    const winHref = d.downloadUrl || d.fileName ? resolveDownloadUrl(d.downloadUrl, winFile, 'download-latest-win') : '';
+    const winHref = d.downloadUrl || d.fileName ? resolveDownloadUrl(d.downloadUrl, winFile, 'download-latest-win', v.isLatest) : '';
 
     return `
       <article class="ver-card ${v.isLatest ? 'is-latest' : ''}">
@@ -151,7 +153,7 @@ function renderCatalog() {
         <ul class="notes-list">${notes.map(n => `<li>${escapeHtml(n)}</li>`).join('')}</ul>
         <div class="card-foot">
           <a href="${escapeHtml(apkHref)}" download="${escapeHtml(apkFile)}" class="btn btn-sm btn-primary">Tải Android (APK)</a>
-          ${winHref ? `<a href="${escapeHtml(winHref)}" download="${escapeHtml(winFile)}" class="btn btn-sm btn-secondary">Tải Windows (ZIP)</a>` : ''}
+          ${winHref ? `<a href="${escapeHtml(winHref)}" download="${escapeHtml(winFile)}" class="btn btn-sm btn-secondary">Tải Windows (${v.desktop.installer ? 'EXE' : 'ZIP'})</a>` : ''}
         </div>
       </article>
     `;

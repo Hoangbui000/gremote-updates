@@ -1,6 +1,36 @@
 [
   {
     "version": "1.0.14",
+    "buildNumber": 71,
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GRemote 1.0.14 (Build 71) — Chọn thư mục cài đặt trên Windows",
+    "releaseDate": "2027-01-02",
+    "releaseNotes": [
+      "Mở bộ cài Windows để chọn nơi lưu GRemote. Trên Desktop chỉ có lối tắt đến ứng dụng.",
+      "Trên Android, giữ mức phóng khi thả tay và cải thiện thao tác kéo khi xem màn hình PC."
+    ],
+    "apkFileName": "GRemote-Android-arm64.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.14-b71/GRemote-Android-arm64.apk",
+    "portalUrl": "https://hoangbui000.github.io/gremote-updates/",
+    "fileSize": "33.1 MB",
+    "sha256": "e33f7993bb02b3ab6e624d5cbba47430675a8e6cb1f8fe2a4bdccd1ac504b58a",
+    "desktop": {
+      "fileName": "GRemote-Windows-x64.zip",
+      "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.14-b71/GRemote-Windows-x64.zip",
+      "fileSize": "23.5 MB",
+      "sha256": "1a7f5927f7ca6f8a829fc027e5ac5e31d1497bb80f52c5117915074270e0fe33",
+      "installer": {
+        "fileName": "GRemote-Setup-x64.exe",
+        "downloadUrl": "https://github.com/Hoangbui000/gremote-updates/releases/download/v1.0.14-b71/GRemote-Setup-x64.exe",
+        "fileSize": "23.7 MB",
+        "sha256": "7376bc0690ea60a6608070990a022452a5f1bf7941e7d86fa8c3ed41ae6fe481"
+      }
+    },
+    "isLatest": true
+  },
+  {
+    "version": "1.0.14",
     "buildNumber": 70,
     "type": "patch",
     "typeName": "Patch Update",
@@ -22,7 +52,7 @@
       "fileSize": "23.5 MB",
       "sha256": "27b171f24db68e29d33fc416ba64f43780fb3e0cbaea8f39a8ee783efcf270cd"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "1.0.14",
